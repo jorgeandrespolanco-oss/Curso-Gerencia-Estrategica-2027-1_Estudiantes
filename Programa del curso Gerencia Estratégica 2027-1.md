@@ -204,7 +204,7 @@ En cada entrega del proyecto, la presentación ante la junta vale 60 % y el repo
 - Dell'Acqua, F., McFowland, E., III, Mollick, E., Lifshitz, H., Kellogg, K. C., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R. (2026). Navigating the jagged technological frontier: Field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality. Organization Science. Publicación anticipada en línea. https://doi.org/10.1287/orsc.2025.21838 (Artículo, acceso: OA, clase 28)
 - Papagiannidis, E., Mikalef, P., & Conboy, K. (2025). Responsible artificial intelligence governance: A review and research framework. Journal of Strategic Information Systems, 34, Artículo 101885. https://doi.org/10.1016/j.jsis.2024.101885 (Artículo, acceso: OA, clase 28)
 - Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, por el que se establecen normas armonizadas en materia de inteligencia artificial (Reglamento de Inteligencia Artificial). (2024). Diario Oficial de la Unión Europea, L, 12 de julio de 2024. http://data.europa.eu/eli/reg/2024/1689/oj (Norma, acceso: Libre, clase 28)
-- Departamento Nacional de Planeación. (2025). Política Nacional de Inteligencia Artificial (Documento CONPES 4144). DNP. https://www.dnp.gov.co (Documento, acceso: Libre, clase 28)
+- Departamento Nacional de Planeación. (2025). Política Nacional de Inteligencia Artificial (Documento CONPES 4144). DNP. https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/4144.pdf (Documento, acceso: Libre, clase 28)
 
 ### Complementaria
 
