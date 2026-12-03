@@ -45,6 +45,18 @@ Gerencia Estratégica 2027-1 · Ingeniería Financiera · Universidad de Medell�
 
 **Ruta de respaldo para el Código País:** el reporte se transmite a la Superfinanciera cada año, entre el 8 y el 31 de enero, sobre el año anterior. En la consulta por entidad de la ruta de respaldo (abajo), busquen en enero de 2026 el «Reporte de implementación de mejores prácticas corporativas» o la «Encuesta Código País».
 
+## Precios para el estudio de evento (Unidad 5, consultados el 3 de diciembre de 2026)
+
+Se descargan **antes de la clase 18** y se pegan en la hoja «Evento - Datos» del archivo de la unidad.
+
+| Serie | Dónde | Cómo |
+|---|---|---|
+| Precio de cierre de su empresa y de la empresa par | Bolsa de Valores de Colombia, página del emisor: https://www.bvc.com.co/renta-variable-mercado-local/ISA?tab=resumen (cambien ISA por el nemotécnico de la empresa) | Sección de históricos. La descarga gratuita trae fecha, cantidad, volumen y precio de cierre, en archivos de hasta 6 meses y hasta 5 años atrás. Bajen un archivo que vaya de unos cinco meses y medio antes del anuncio a una semana después, y copien solo la fecha y el precio de cierre. |
+| MSCI COLCAP diario | Banco de la República: https://suameca.banrep.gov.co/estadisticas-economicas/informacionSerie/2500/indice_mercado_accionario_colcap | Descarguen la serie diaria y copien la fecha y el valor del mismo periodo. |
+| Fecha del anuncio (día 0) | Comunicado de información relevante de la operación, en la BVC o en la ruta de respaldo de la Superfinanciera (abajo) | Si el comunicado salió después del cierre, el día 0 es el día hábil siguiente. |
+
+Peguen solo valores, en formato de fecha y número. La hoja ordena las fechas y usa solo los días que tienen las tres series; la celda B4 de «Evento - Resultados» debe decir «OK».
+
 ## Ruta de respaldo (sirve para todas las empresas)
 
 Todas las empresas que cotizan en la BVC deben publicar su información en la Superintendencia Financiera:
